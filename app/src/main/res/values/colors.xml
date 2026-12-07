@@ -1,0 +1,8 @@
+<resources>
+    <color name="header_blue">#0066B2</color>
+    <color name="body_navy">#042947</color>
+    <color name="divider">#124168</color>
+    <color name="white">#FFFFFF</color>
+    <color name="text_dim">#9FB3C8</color>
+    <color name="green">#4CAF50</color>
+</resources>

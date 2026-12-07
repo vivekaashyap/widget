@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">To-Do Widget</string>
+    <string name="add_task">Add</string>
+    <string name="task_hint">New task</string>
+    <string name="widget_title">Tasks</string>
+</resources>
